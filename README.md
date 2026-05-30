@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there! 👋 I'm Ashish Kumar Gouda
 
-<!--
-**ashishkumargouda/ashishkumargouda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Prompt Engineer** and **System Engineer** based in Odisha, India. I specialize in prompt writing, optimizing AI interactions, and designing efficient system architectures. 
 
-Here are some ideas to get you started:
+## 🛠️ My Skills & Expertise
+* **AI & Prompting:** Prompt Engineering, Advanced Prompt Writing, LLM Optimization
+* **Systems:** System Engineering, Architecture Design, Troubleshooting
+* **Tools & Environments:** Git, GitHub, Linux Command Line
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Doing
+* 🔭 Currently working on building my professional portfolio.
+* 🌱 Continually refining my prompt engineering techniques and system workflows.
+* 🤝 Open to collaborating on AI-driven tools and system optimization projects.
